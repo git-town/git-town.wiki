@@ -1,6 +1,6 @@
 #### NAME
 
-git-extract - copies selected commits into their own feature branch
+git-extract - copies selected commits from the current branch into their own branch
 
 #### SYNOPSIS
 
@@ -11,8 +11,11 @@ git extract -abort
 
 #### DESCRIPTION
 
-Creates a feature branch and cherry-picks the commits into it.<br/>
-If not given any commits, prompts the user to select commits from a list of commits unique to the current branch.
+* sync the main branch
+* create a feature branch off it
+* cherry pick commits
+
+If no commits are supplied, prompts the user to select from a list of commits unique to the current branch.
 
 #### OPTIONS
 
