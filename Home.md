@@ -6,3 +6,9 @@
 - [git-ship](/Originate/git-town/wiki/git-ship)
 - [git-sync](/Originate/git-town/wiki/git-sync)
 - [git-sync-fork](/Originate/git-town/wiki/git-sync-fork)
+
+### Notes
+
+* each command only fetches the remote repository once
+* automatically prunes no longer existing remote branches
+* only pushes to the remote when the local branch is ahead
