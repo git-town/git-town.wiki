@@ -26,7 +26,7 @@ Squash merges the current branch, or `<branchname>` if given, into the main bran
 ```
 <branchname>
   The branch to ship. 
-  If not provided, uses the current branch
+  If not provided, uses the current branch.
 
 -m <message>
   Provide the commit message for the squash merge. 
