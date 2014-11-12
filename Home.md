@@ -1,6 +1,6 @@
 ## Commands
 
-- git-extract
+- [git-extract](/Originate/git-town/wiki/git-extract)
 - git-hack
 - git-prune-branches
 - git-ship
