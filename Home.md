@@ -7,6 +7,10 @@
 - [git-sync](/Originate/git-town/wiki/git-sync)
 - [git-sync-fork](/Originate/git-town/wiki/git-sync-fork)
 
+### Output
+
+Each command is simply running a series of git commands. Every git command is printed along with what branch it runs on and its output. 
+
 ### Notes
 
 * each command only fetches the remote repository once
