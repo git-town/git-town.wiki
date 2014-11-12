@@ -11,11 +11,11 @@ git extract -abort
 
 #### DESCRIPTION
 
+If no commits are provided, prompts the user to select from a list of commits unique to the current branch.
+
 * sync the main branch
 * create a feature branch off it
 * cherry pick commits
-
-If no commits are supplied, prompts the user to select from a list of commits unique to the current branch.
 
 #### OPTIONS
 
