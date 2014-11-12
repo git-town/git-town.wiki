@@ -11,7 +11,7 @@ git hack -abort
 
 #### DESCRIPTION
 
-Sync the main branch and create a new feature branch with the given name. <br/>
+Sync the main branch and create a new feature branch with the given name.
 Brings over all uncommitted changes.
 
 #### OPTIONS
