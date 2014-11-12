@@ -1,15 +1,15 @@
-### NAME
+#### NAME
 
 git-ship - ships a completed feature branch
 
-### SYNOPSIS
+#### SYNOPSIS
 
 ```
 git ship [<branchname>] [-m <message>]
 git ship --abort
 ```
 
-### DESCRIPTION
+#### DESCRIPTION
 
 Squash merges the current branch, or `<branchname>` if given, into the main branch, leading to linear history on the main branch.
 
@@ -21,7 +21,7 @@ Squash merges the current branch, or `<branchname>` if given, into the main bran
 * deletes `<branchname>` from the local and remote repositories
 
 
-### OPTIONS
+#### OPTIONS
 
 ```
 <branchname>
