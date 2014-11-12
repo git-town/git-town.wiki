@@ -9,7 +9,12 @@
 
 ### Output
 
-Each command is simply running a series of git commands. Every git command is printed along with what branch it runs on and its output. 
+Each command is simply running a series of git commands. Every git command is printed in the following format:
+
+```
+[<branchname>] git <command>
+<output>
+```
 
 ### Notes
 
